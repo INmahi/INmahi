@@ -1,4 +1,4 @@
-## Ishat Noor Mahi
+<img width="100%" alt="Ishat Noor Mahi" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e3a5f&height=150&section=header&text=Ishat%20Noor%20Mahi&fontSize=38&fontColor=e2e8f0&fontAlign=50&fontAlignY=40&animation=fadeIn" />
 
 `statistics` · `machine learning` · `robotics`
 
@@ -46,10 +46,15 @@ and I'm working toward research in machine learning, computer vision and earth o
 
 <br>
 
-### Direction
+### Activity
 
-Forward deployed engineering first, then an AI automation startup in Bangladesh.
+<p>
+  <img height="165" src="https://inmahi-gh-stats.netlify.app/api?username=INmahi" alt="GitHub stats" />
+  <img height="165" src="https://inmahi-gh-stats.netlify.app/api/top-langs?username=INmahi" alt="Top languages" />
+</p>
 
 <br>
 
 [LinkedIn](https://linkedin.com/in/mahi01) · [ishatnoormahi.me](https://ishatnoormahi.me)
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e3a5f&height=110&section=footer" />
