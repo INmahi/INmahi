@@ -52,4 +52,4 @@ Forward deployed engineering first, then an AI automation startup in Bangladesh.
 
 <br>
 
-[LinkedIn](https://linkedin.com/in/mahi01) · [All links](https://inmlink.netlify.app/)
+[LinkedIn](https://linkedin.com/in/mahi01) · [ishatnoormahi.me](https://ishatnoormahi.me)
